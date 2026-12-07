@@ -16,6 +16,7 @@ The solutions are organized by topic and problem sets, focusing on clean code, c
 │   ├── calculating_protein_mass.py
 │   ├── catalan_numbers_and_rna_secondary_structures.py
 │   ├── complementing_a_strand_of_dna.py
+│   ├── completing_a_tree.py
 │   ├── computing_gc_content.py
 │   ├── consensus_and_profile.py
 │   ├── counting_dna_nucleotides.py
@@ -27,9 +28,11 @@ The solutions are organized by topic and problem sets, focusing on clean code, c
 │   ├── finding_a_motif_in_dna.py
 │   ├── finding_a_protein_motif.py
 │   ├── finding_a_shared_motif.py
+│   ├── finding_a_spliced_motif.py
 │   ├── genome_assembly_as_shortest_superstring.py
 │   ├── independent_alleles.py
-│   ├── inferring_mrna_deom_protein.py
+│   ├── inferring_mrna_from_protein.py
+│   ├── introduction_to_random_strings.py
 │   ├── locating_restriction_sites.py
 │   ├── longest_increasing_subsequence.py
 │   ├── mendels_first_law.py
