@@ -20,7 +20,10 @@ The solutions are organized by topic and problem sets, focusing on clean code, c
 │   ├── computing_gc_content.py
 │   ├── consensus_and_profile.py
 │   ├── counting_dna_nucleotides.py
+│   ├── counting_phylogenetic_ancestors.py
 │   ├── counting_point_mutations.py
+│   ├── counting_subsets.py
+│   ├── creating_a_distance_matrix.py
 │   ├── enumerating_gene_orders.py
 │   ├── enumerating_kmers_lexicographically.py
 │   ├── enumerating_oriented_gene_ordering.py
@@ -35,6 +38,8 @@ The solutions are organized by topic and problem sets, focusing on clean code, c
 │   ├── introduction_to_random_strings.py
 │   ├── locating_restriction_sites.py
 │   ├── longest_increasing_subsequence.py
+│   ├── matching_random_motifs.py
+│   ├── maximum_matchings_and_rna_secondary_structures.py
 │   ├── mendels_first_law.py
 │   ├── mortal_fibonacci_rabbits.py
 │   ├── open_reading_frames.py
@@ -44,6 +49,7 @@ The solutions are organized by topic and problem sets, focusing on clean code, c
 │   ├── rabbits_and_recurrence_relations.py
 │   ├── reversal_distance.py
 │   ├── rna_splicing.py
+│   ├── speeding_up_motif_finding.py
 │   ├── transcribing_dna_into_rna.py
 │   ├── transitions_and_transversions.py
 │   └── translating_rna_into_protein.py
