@@ -1,7 +1,7 @@
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-DATA_FILE = SCRIPT_DIR / 'data' / 'rosalind_revc.txt'
+DATA_FILE = SCRIPT_DIR / 'data' / 'rosalind_dna.txt'
 
 with open(DATA_FILE, 'r') as f:
 	data = f.read().rstrip()
